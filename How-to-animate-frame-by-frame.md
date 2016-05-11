@@ -1,4 +1,4 @@
-```
+```python
 def on_timeline_new_frame(timeline, frame_num, your_own_callback_lpar):
     # ...
     # your animation code
